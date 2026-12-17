@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sebastián Parras Fernández · Técnico de RR. HH. y Data Analyst e IA</title>
+<meta name="description" content="CV de Sebastián Parras Fernández: Técnico de Recursos Humanos y Data Analyst e IA en formación.">
+<meta name="theme-color" content="#d8e7f5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #d8e7f5;
+    --ink: #101f30;
+    --muted: #526d85;
+    --label: #42596f;
+    --line: #a9c2da;
+    --accent: #14509c;
+    --sans: "Public Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: ui-monospace, "Cascadia Mono", Consolas, "Lucida Console", monospace;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection { background: color-mix(in srgb, var(--accent) 24%, transparent); }
+
+  a {
+    color: inherit;
+    transition: color 0.15s ease;
+  }
+
+  a:hover, a:focus-visible { color: var(--accent); }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  h1, h2, h3, p, ul, ol { margin: 0; }
+  ul, ol { padding: 0; list-style: none; }
+
+  .skip { position: absolute; left: -9999px; }
+  .skip:focus {
+    left: 16px; top: 16px;
+    background: var(--ink); color: var(--bg);
+    padding: 6px 10px; border-radius: 4px; z-index: 10;
+  }
+
+  .page {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 64px 56px 72px;
+  }
+
+  /* Cabecera: nombre enorme + contacto arriba a la derecha */
+  .head {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 36px;
+    align-items: start;
+    padding-bottom: 26px;
+    border-bottom: 4px solid var(--ink);
+  }
+
+  h1 {
+    font-size: clamp(48px, 9vw, 88px);
+    font-weight: 800;
+    line-height: 0.94;
+    letter-spacing: -0.035em;
+    text-transform: uppercase;
+  }
+
+  .role {
+    margin-top: 20px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+
+  .contact-top {
+    padding-top: 10px;
+    text-align: right;
+    font-family: var(--mono);
+    font-size: 13px;
+    line-height: 1.95;
+    white-space: nowrap;
+  }
+
+  .contact-top a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+  }
+
+  /* Secciones numeradas: etiqueta mono a la izquierda, contenido a la derecha */
+  .section {
+    display: grid;
+    grid-template-columns: 210px minmax(0, 1fr);
+    column-gap: 48px;
+    padding: 26px 0 30px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .section:last-of-type { border-bottom: none; }
+
+  .section-label {
+    align-self: start;
+    position: sticky;
+    top: 24px;
+    font-family: var(--mono);
+    font-size: 12.5px;
+    font-weight: 400;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--label);
+    padding-top: 5px;
+  }
+
+  .section-label .num { margin-right: 18px; }
+
+  .section-body { min-width: 0; }
+
+  p { max-width: 64ch; }
+  p + p { margin-top: 10px; }
+
+  /* Entradas: Puesto / Empresa a la izquierda, fecha mono a la derecha */
+  .entry + .entry { margin-top: 26px; }
+
+  .entry-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 2px 20px;
+  }
+
+  .entry-title { font-size: 16.5px; font-weight: 400; line-height: 1.4; }
+  .entry-title strong { font-weight: 700; }
+  .entry-title .company { color: var(--muted); }
+  .entry-title a { text-decoration: none; }
+  .entry-title a:hover, .entry-title a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+
+  .entry-date {
+    font-family: var(--mono);
+    font-size: 12.5px;
+    color: var(--label);
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .entry ul { margin-top: 6px; max-width: 64ch; }
+
+  .entry li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 3px;
+  }
+  .entry li:last-child { margin-bottom: 0; }
+
+  .entry li::before {
+    content: "•";
+    position: absolute;
+    left: 2px;
+    top: 0;
+  }
+
+  .entry .note-line { margin-top: 6px; color: var(--muted); }
+  .entry .note-line strong { color: var(--ink); }
+
+  .skill-line + .skill-line { margin-top: 6px; }
+
+  .profile-link {
+    font-family: var(--mono);
+    font-size: 14px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  @media (max-width: 760px) {
+    .page { padding: 38px 20px 52px; }
+    .head { grid-template-columns: minmax(0, 1fr); row-gap: 18px; }
+    .contact-top { text-align: left; padding-top: 0; white-space: normal; }
+    .section { grid-template-columns: minmax(0, 1fr); row-gap: 12px; padding: 22px 0 26px; }
+    .section-label { position: static; }
+    .entry-date { white-space: normal; }
+  }
+
+  @media print {
+    @page { margin: 14mm; }
+    body { background: #ffffff; font-size: 11pt; }
+    .page { max-width: none; padding: 0; }
+    .section-label { position: static; }
+    .entry { break-inside: avoid; }
+    .skip { display: none; }
+  }
+</style>
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <div class="page">
+    <header class="head">
+      <div>
+        <h1>Sebastián Parras Fernández</h1>
+        <p class="role">Técnico de Recursos Humanos | Data Analyst e IA (en formación)</p>
+      </div>
+      <nav class="contact-top" aria-label="Perfiles">
+        <ul>
+          <li><a href="https://www.linkedin.com/in/sebastian-parras" target="_blank" rel="noopener noreferrer">linkedin.com/in/sebastian-parras</a></li>
+          <li><a href="https://github.com/Sebascode21" target="_blank" rel="noopener noreferrer">github.com/Sebascode21</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="section" aria-labelledby="perfil-h">
+        <h2 class="section-label" id="perfil-h"><span class="num">01</span>Perfil</h2>
+        <div class="section-body">
+          <p>Graduado en Relaciones Laborales y Recursos Humanos con experiencia en gestión laboral (contratos, nóminas y seguros sociales) y atención al cliente. Actualmente en formación como Data Analyst e IA en Upgrade Hub. Busco incorporarme a un equipo donde aportar visión de personas, capacidad analítica y orientación a resultados.</p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="experiencia-h">
+        <h2 class="section-label" id="experiencia-h"><span class="num">02</span>Experiencia</h2>
+        <div class="section-body">
+
+          <article class="entry">
+            <div class="entry-head">
+              <h3 class="entry-title"><strong>Golf Starter</strong> <span class="company">/ Calanova Golf Club · Mijas, Málaga</span></h3>
+              <span class="entry-date">09/2022 – Actualidad</span>
+            </div>
+            <ul>
+              <li>Coordiné las salidas y el flujo de jugadores para cumplir los horarios establecidos.</li>
+              <li>Gestioné la entrega, recogida y control de la flota de buggies.</li>
+              <li>Atendí a clientes y resolví incidencias en tiempo real, en español e inglés.</li>
+            </ul>
+          </article>
+
+          <article class="entry">
+            <div class="entry-head">
+              <h3 class="entry-title"><strong>Auxiliar de servicios</strong> <span class="company">/ UTE Masa Sagital · Aeropuerto de Málaga</span></h3>
+              <span class="entry-date">03/2022 – 09/2022</span>
+            </div>
+            <ul>
+              <li>Presté asistencia a personas de movilidad reducida siguiendo los protocolos del aeropuerto.</li>
+            </ul>
+          </article>
+
+          <article class="entry">
+            <div class="entry-head">
+              <h3 class="entry-title"><strong>Peón de obra</strong> <span class="company">/ Feradi Construction · Málaga</span></h3>
+              <span class="entry-date">02/2021 – 09/2021</span>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry-head">
+              <h3 class="entry-title"><strong>Auxiliar de servicios</strong> <span class="company">/ Ferrovial Servicios, S.A. · Aeropuerto de Málaga</span></h3>
+              <span class="entry-date">03/2019 – 11/2019</span>
+            </div>
+            <ul>
+              <li>Acompañé y ayudé a personas de movilidad reducida en sus desplazamientos.</li>
+            </ul>
+          </article>
+
+          <article class="entry">
+            <div class="entry-head">
+              <h3 class="entry-title"><strong>Técnico laboral</strong> <span class="company">/ GEDOFU · Fuengirola, Málaga</span></h3>
+              <span class="entry-date">09/2017 – 07/2018</span>
+            </div>
+            <ul>
+              <li>Gestión de altas, bajas, contratos, nóminas y envío de seguros sociales.</li>
+              <li>Envío de partes Delta y presentación de los modelos 111 y 190.</li>
+            </ul>
+          </article>
+
+          <article class="entry">
+            <div class="entry-head">
+              <h3 class="entry-title"><strong>Técnico de Recursos Humanos</strong> <span class="company">/ B2B Recursos Humanos</span></h3>
+              <span class="entry-date">06/2016 – 09/2017</span>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry-head">
+              <h3 class="entry-title"><strong>Ayudante de camarero</strong> <span class="company">/ La Butibamba</span></h3>
+              <span class="entry-date">05/2016 – 07/2016</span>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry-head">
+              <h3 class="entry-title"><strong>Asistente administrativo (dpto. laboral)</strong> <span class="company">/ Gestoría GEDOFU S.L.</span></h3>
+              <span class="entry-date">05/2015 – 06/2015</span>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="formacion-h">
+        <h2 class="section-label" id="formacion-h"><span class="num">03</span>Formación</h2>
+        <div class="section-body">
+
+          <article class="entry">
+            <div class="entry-head">
+              <h3 class="entry-title"><strong>Data Analyst e Inteligencia Artificial</strong> <span class="company">/ Upgrade Hub (bootcamp)</span></h3>
+              <span class="entry-date">09/2026 – En curso</span>
+            </div>
+            <p class="note-line"><strong>Contenido:</strong> análisis de datos, Python, SQL, visualización, IA.</p>
+          </article>
+
+          <article class="entry">
+            <div class="entry-head">
+              <h3 class="entry-title"><strong>Grado en Relaciones Laborales y Recursos Humanos</strong> <span class="company">/ Universidad de Málaga</span></h3>
+              <span class="entry-date">2011 – 2015</span>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry-head">
+              <h3 class="entry-title"><strong>Bachillerato de Ciencias Sociales</strong> <span class="company">/ IES La Cala de Mijas</span></h3>
+              <span class="entry-date">2009 – 2011</span>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="habilidades-h">
+        <h2 class="section-label" id="habilidades-h"><span class="num">04</span>Habilidades</h2>
+        <div class="section-body">
+          <p class="skill-line"><strong>Análisis de datos e IA:</strong> Python, SQL, Power BI</p>
+          <p class="skill-line"><strong>Ofimática:</strong> Microsoft Excel, Microsoft Office</p>
+          <p class="skill-line"><strong>Gestión de RR. HH.:</strong> contratos, altas y bajas, nóminas, seguros sociales, partes Delta, modelos 111 y 190</p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="proyectos-h">
+        <h2 class="section-label" id="proyectos-h"><span class="num">05</span>Proyectos de GitHub</h2>
+        <div class="section-body">
+          <article class="entry">
+            <div class="entry-head">
+              <h3 class="entry-title"><strong><a href="https://github.com/Sebascode21" target="_blank" rel="noopener noreferrer">GitHub</a></strong> <span class="company">/ Perfil</span></h3>
+              <span class="entry-date">github.com/Sebascode21</span>
+            </div>
+            <p class="note-line">Proyectos y código en mi perfil de GitHub. Aquí se irán añadiendo los proyectos destacados a medida que se publiquen.</p>
+          </article>
+          <!--
+            AÑADIR PROYECTOS (solo cuando el usuario los facilite; no inventar nombre, URL,
+            descripción, tecnologías ni fechas). Para cada proyecto, copiar una entrada
+            como la de arriba dentro de .section-body, sustituyendo el perfil por el proyecto:
+
+            <article class="entry">
+              <div class="entry-head">
+                <h3 class="entry-title"><strong><a href="URL DEL REPO">Nombre del proyecto</a></strong> <span class="company">/ Tecnología, solo si el usuario la confirma</span></h3>
+                <span class="entry-date">Año, solo si el usuario lo confirma</span>
+              </div>
+              <p class="note-line">Descripción breve facilitada por el usuario.</p>
+              <ul><li>Detalle facilitado por el usuario.</li></ul>
+            </article>
+          -->
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="idiomas-h">
+        <h2 class="section-label" id="idiomas-h"><span class="num">06</span>Idiomas</h2>
+        <div class="section-body">
+          <p>Español — nativo · Inglés — Nivel medio-alto</p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="otros-datos-h">
+        <h2 class="section-label" id="otros-datos-h"><span class="num">07</span>Otros datos</h2>
+        <div class="section-body">
+          <p>Incorporación inmediata · Vehículo propio · Carnet B</p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+</body>
+</html>
